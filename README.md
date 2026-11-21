@@ -101,4 +101,4 @@ The plugin comes with PHPUnit tests:
 
 ## Licence
 
-GNU GPL v3 or later.
+GNU GPL v3 or later. The full text is in the file `LICENSE`.

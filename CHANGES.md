@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.1 (2026-11-22)
+
+- Added the LICENSE file (GNU GPL v3) to the plugin root.
+- Tests: annotations adjusted for the code checker on Moodle 4.4 and 4.5.
+- No change to the behaviour of the plugin.
+
 ## 1.0.0 (2026-11-11)
 
 - First release.
